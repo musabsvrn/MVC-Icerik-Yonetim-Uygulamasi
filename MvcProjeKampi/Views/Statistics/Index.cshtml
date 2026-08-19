@@ -1,0 +1,97 @@
+﻿@using EntityLayer.Concrete
+@model List<Category>
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<br />
+@using (Html.BeginForm("EditCategory", "AdminCategory", FormMethod.Post))
+{
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white mb-3" style="background-color: #9b59b6; border-radius: 0; padding: 20px; text-align: center;">
+            <div class="card-body" style="padding: 0;">
+
+                <h1 style="font-size: 50px; margin: 0; font-weight: 500;">
+                    @ViewBag.KategoriSayisi
+                </h1>
+
+                <p style="font-size: 18px; margin: 0; opacity: 0.8;">
+                    Kategori Sayısı
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white mb-3" style="background-color: #9b59b6; border-radius: 0; padding: 20px; text-align: center;">
+            <div class="card-body" style="padding: 0;">
+
+                <h1 style="font-size: 50px; margin: 0; font-weight: 500;">
+                    @ViewBag.BaslikSayisi
+                </h1>
+
+                <p style="font-size: 18px; margin: 0; opacity: 0.8;">
+                    Başlık Sayısı
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white mb-3" style="background-color: #9b59b6; border-radius: 0; padding: 20px; text-align: center;">
+            <div class="card-body" style="padding: 0;">
+
+                <h1 style="font-size: 50px; margin: 0; font-weight: 500;">
+                    @ViewBag.yazarSayisi
+                </h1>
+
+                <p style="font-size: 18px; margin: 0; opacity: 0.8;">
+                    Yazar adında a harfi geçen yazar sayısı
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white mb-3" style="background-color: #9b59b6; border-radius: 0; padding: 20px; text-align: center;">
+            <div class="card-body" style="padding: 0;">
+
+                <h1 style="font-size: 50px; margin: 0; font-weight: 500;">
+                    @ViewBag.EnFazlaBaslik
+                </h1>
+
+                <p style="font-size: 18px; margin: 0; opacity: 0.8;">
+                    En Fazla Başlığa Sahip Kategori Adı
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white mb-3" style="background-color: #9b59b6; border-radius: 0; padding: 20px; text-align: center;">
+            <div class="card-body" style="padding: 0;">
+
+                <h1 style="font-size: 50px; margin: 0; font-weight: 500;">
+                    @ViewBag.StatusFarki
+                </h1>
+
+                <p style="font-size: 18px; margin: 0; opacity: 0.8;">
+                    Kategori tablosunda durumu true olan kategoriler ile false olan kategoriler arasındaki sayısal fark
+                </p>
+
+            </div>
+        </div>
+    </div>
+</div>
+}
+
+
